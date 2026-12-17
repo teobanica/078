@@ -1,0 +1,27 @@
+{
+  "title": "Affine homogeneous spaces: algebraic geometry",
+  "description": "<p>Preprint (64 pages, PDF and LaTeX source).</p><p>We survey the algebraic geometry of affine homogeneous spaces of compact matrix quantum groups and prove new results on their equations, stabilizers and invariant laws.</p><p>When do the orbit coordinates generate all polynomial functions on the quotient by the stabilizer? We give a cubic criterion and solve this problem for arbitrary lists of vectors in the defining representations of uniform easy quantum groups. We show that for N at least 2, the sections of the free complex sphere obtained by fixing the sum of the squares of the coordinates have the same projective algebra throughout the closed unit disk.</p><p>We determine when the rank equations for rectangular partial isometries give an ergodic action, identify the projective algebras of half-liberated partial isometries and establish a fourth moment criterion for weighted sums of coordinates. We also compute stabilizers after twisting.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.3"
+    }
+  ],
+  "keywords": [
+    "noncommutative algebraic geometry",
+    "compact matrix quantum groups",
+    "affine homogeneous spaces",
+    "uniform easy quantum groups",
+    "quantum stabilizers",
+    "free spheres",
+    "partial isometries",
+    "Weingarten integration",
+    "free probability"
+  ]
+}
